@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""A data analyst, explained through a million shopping baskets."""
+"""A data analyst, explained through a million shopping baskets.
+
+Revision: grandma herself closes the line, so the analogy lands at home.
+"""
 
 import os
 from pathlib import Path
